@@ -17,8 +17,7 @@ from specstream_api import extract, search
 
 @function_tool
 def web_search(query: str, num: int = 10) -> dict:
-    """Search the live web. Returns up to `num` results, each with title, url, publish date and a snippet of the
-    page lines that best match the question.
+    """Search the live web: up to `num` results, each with title, url, publish date and the best matching lines.
 
     Args:
         query: the question in everyday words, in any language.
